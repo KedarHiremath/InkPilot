@@ -1,0 +1,115 @@
+.ai-mode-toolbar {
+  width: 74px;
+  flex-shrink: 0;
+  background-color: var(--bg-surface);
+  border-right: 1px solid var(--border-subtle);
+  padding: 12px 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  z-index: 10;
+  user-select: none;
+}
+
+.ai-mode-toolbar-heading {
+  font-size: 10px;
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  color: var(--text-muted);
+}
+
+.ai-mode-toolbar-list {
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+}
+
+.ai-mode-btn {
+  position: relative;
+  width: 100%;
+  padding: 10px 4px 8px;
+  border-radius: var(--radius-md);
+  border: 1px solid transparent;
+  background-color: transparent;
+  color: var(--text-secondary);
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: 5px;
+  transition: background-color 140ms ease, color 140ms ease, border-color 140ms ease;
+}
+
+.ai-mode-btn:hover {
+  background-color: var(--bg-subtle);
+  color: var(--text-primary);
+}
+
+.ai-mode-btn-icon {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.ai-mode-btn-label {
+  font-size: 11px;
+  font-weight: 500;
+  line-height: 1.1;
+}
+
+.ai-mode-btn--active {
+  font-weight: 600;
+}
+
+.ai-mode-btn--active::before {
+  content: '';
+  position: absolute;
+  left: -8px;
+  top: 10px;
+  bottom: 10px;
+  width: 3px;
+  border-radius: 0 3px 3px 0;
+}
+
+.ai-mode-btn--equation.ai-mode-btn--active {
+  background-color: var(--mode-equation-soft);
+  border-color: #bfdbfe;
+  color: var(--mode-equation);
+}
+
+.ai-mode-btn--equation.ai-mode-btn--active::before {
+  background-color: var(--mode-equation);
+}
+
+.ai-mode-btn--text.ai-mode-btn--active {
+  background-color: var(--mode-text-soft);
+  border-color: #99f6e4;
+  color: var(--mode-text);
+}
+
+.ai-mode-btn--text.ai-mode-btn--active::before {
+  background-color: var(--mode-text);
+}
+
+.ai-mode-btn--diagram.ai-mode-btn--active {
+  background-color: var(--mode-diagram-soft);
+  border-color: #ddd6fe;
+  color: var(--mode-diagram);
+}
+
+.ai-mode-btn--diagram.ai-mode-btn--active::before {
+  background-color: var(--mode-diagram);
+}
+
+.ai-mode-btn--prompt.ai-mode-btn--active {
+  background-color: var(--mode-prompt-soft);
+  border-color: #fde68a;
+  color: var(--mode-prompt);
+}
+
+.ai-mode-btn--prompt.ai-mode-btn--active::before {
+  background-color: var(--mode-prompt);
+}

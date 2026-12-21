@@ -1,0 +1,14 @@
+.whiteboard-canvas-root {
+  position: relative;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  background-color: #ffffff;
+  overflow: hidden;
+}
+
+.whiteboard-canvas-root .excalidraw {
+  width: 100%;
+  height: 100%;
+}
